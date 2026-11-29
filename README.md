@@ -50,7 +50,7 @@ Spring Boot 3, Thymeleaf, PostgreSQL, Flyway (обоснование — в ADR)
 | [0005](adr/0005-scheduled-jobs-with-notification-log.md) | Фоновые задачи `@Scheduled` с журналом уведомлений |
 | [0006](adr/0006-session-based-authentication.md) | Сеансовая аутентификация Spring Security |
 | [0007](adr/0007-telegram-channel-long-polling.md) | Telegram через длинный опрос и стратегию каналов |
-| [0008](adr/0008-uml-models-as-text.md) | UML-модели как текст: Graphviz DOT и Mermaid |
+| [0008](adr/0008-uml-models-as-text.md) | UML-модели в draw.io (XML) в едином стиле ГОСТ + PDF/PNG |
 
 Разработка ведётся в папке `project/` по согласованному плану v3 (итерации с 23.11.2026).
 Сейчас там каркас Spring Boot 3.5 (модули-пакеты `by.bsuir.subscope.*`), миграции Flyway
@@ -71,7 +71,7 @@ Spring Boot 3, Thymeleaf, PostgreSQL, Flyway (обоснование — в ADR)
 | `srs/tools/sysml2png.py` | Построение PNG из моделей SysML v2 |
 | `sdd/sdd.md`, `sdd/models/`, `sdd/images/` | Описание дизайна, модели диаграмм (Graphviz, диаграммы последовательности) и их PNG |
 | `sdd/tools/diagrams.py` | Построение PNG диаграмм SDD |
-| `uml/` | Глоссарий, дополнительные спецификации, модель прецедентов, UML-модели (`uml/models`) и их PNG; `uml/tools/uml.py` — построение изображений |
+| `uml/` | Глоссарий, дополнительные спецификации, модель прецедентов и четыре UML-диаграммы в формате draw.io (XML), PDF и PNG (`uml/images/`) |
 | `.github/workflows/build.yml` | Сборка и тесты в GitHub Actions |
 | `adr/NNNN-*.md` | Протоколы архитектурных решений |
 | `plan/` | План реализации, переписка с Заказчиком, скрипт `plan/tools/plan.py` для таблиц и диаграмм Ганта |

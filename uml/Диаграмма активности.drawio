@@ -1,0 +1,350 @@
+<mxfile host="Electron" agent="draw.io">
+  <diagram name="ДА" id="act-subscope-login">
+    <mxGraphModel dx="5080" dy="3060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3100" pageHeight="1850" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n_start" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Начало" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_open_page" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Открытие страницы&amp;nbsp;&lt;div&gt;входа в приложение&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="n_csrf" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Проверка маркера&amp;nbsp;&lt;div&gt;защиты формы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="c_csrf" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Маркер формы&lt;br&gt;действителен?" vertex="1">
+          <mxGeometry height="118" width="310" x="170" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_csrf" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Обновление формы&amp;nbsp;&lt;div&gt;и вывод предупреждения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="565" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_b0" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Б" vertex="1">
+          <mxGeometry height="82" width="82" x="905" y="463" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_b_in" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Б" vertex="1">
+          <mxGeometry height="82" width="82" x="40" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="n_wait" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Ожидание ввода почты и пароля" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="n_input" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Ввод электронной почты и пароля" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="c_filled" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Поля формы&lt;br&gt;заполнены?" vertex="1">
+          <mxGeometry height="118" width="310" x="170" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_emp" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод подсказки&amp;nbsp;&lt;div&gt;об обязательных полях&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="565" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_b1" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Б" vertex="1">
+          <mxGeometry height="82" width="82" x="905" y="898" as="geometry" />
+        </mxCell>
+        <mxCell id="n_send" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Отправка запроса&amp;nbsp;&lt;div&gt;на вход на сервер&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="n_lookup" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Поиск учётной записи&amp;nbsp;&lt;div&gt;по адресу почты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="190" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_a1" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="А" vertex="1">
+          <mxGeometry height="82" width="82" x="284" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_a2" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="А" vertex="1">
+          <mxGeometry height="82" width="82" x="1284" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c_found" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Учётная запись&lt;br&gt;найдена?" vertex="1">
+          <mxGeometry height="118" width="310" x="1170" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_nf" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись неудачной попытки&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1565" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_nf" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод сообщения&amp;nbsp;&lt;div&gt;о неверных данных&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1905" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_b2" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Б" vertex="1">
+          <mxGeometry height="82" width="82" x="2245" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="c_adm_blk" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Заблокирована&lt;br&gt;администратором?" vertex="1">
+          <mxGeometry height="118" width="310" x="1170" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_adm" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись отклонённого входа&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1565" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_adm" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод сообщения&amp;nbsp;&lt;div&gt;о блокировке записи&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1905" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_v1" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="В" vertex="1">
+          <mxGeometry height="82" width="82" x="2245" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="c_tmp_blk" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Действует временная&lt;br&gt;блокировка?" vertex="1">
+          <mxGeometry height="118" width="310" x="1170" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_tmp" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись отклонённого входа&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1565" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_tmp" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод времени&amp;nbsp;&lt;div&gt;до снятия блокировки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1905" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_v2" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="В" vertex="1">
+          <mxGeometry height="82" width="82" x="2245" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="n_verify" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Сверка введённого пароля&amp;nbsp;&lt;div&gt;с сохранённым хешем&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="c_pass" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Пароль&lt;br&gt;подтверждён?" vertex="1">
+          <mxGeometry height="118" width="310" x="1170" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="n_inc" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Увеличение счётчика неудачных попыток" vertex="1">
+          <mxGeometry height="92" width="270" x="1565" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="c_limit" parent="1" style="rhombus;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Достигнут предел&lt;br&gt;пяти попыток?" vertex="1">
+          <mxGeometry height="118" width="310" x="1905" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_bad" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись неудачной попытки&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="2285" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_bad" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод сообщения&amp;nbsp;&lt;div&gt;о неверных данных&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="2625" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_b3" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Б" vertex="1">
+          <mxGeometry height="82" width="82" x="2965" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="n_block" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Блокировка входа&amp;nbsp;&lt;div&gt;на пятнадцать минут&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1925" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_blk" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись временной блокировки&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="2285" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="n_err_blk" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Вывод сообщения&amp;nbsp;&lt;div&gt;о временной блокировке&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="2625" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_v3" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="В" vertex="1">
+          <mxGeometry height="82" width="82" x="2965" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="n_reset" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Сброс счётчика неудачных попыток" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="n_session" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Создание пользовательского сеанса" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="1105" as="geometry" />
+        </mxCell>
+        <mxCell id="n_log_ok" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Запись успешного входа&amp;nbsp;&lt;div&gt;в журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="n_calc" parent="1" style="shape=process;whiteSpace=wrap;backgroundOutline=1;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Расчёт показателей обзора&amp;nbsp;&lt;div&gt;в базовой валюте&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="1385" as="geometry" />
+        </mxCell>
+        <mxCell id="n_main" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Отображение главной страницы&amp;nbsp;&lt;div&gt;по роли&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="1525" as="geometry" />
+        </mxCell>
+        <mxCell id="conn_v_in" parent="1" style="ellipse;whiteSpace=wrap;aspect=fixed;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="В" vertex="1">
+          <mxGeometry height="82" width="82" x="1590" y="1670" as="geometry" />
+        </mxCell>
+        <mxCell id="n_end" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" value="Конец" vertex="1">
+          <mxGeometry height="92" width="270" x="1190" y="1665" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_open_page" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_open_page" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_csrf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_csrf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_csrf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="c_csrf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_csrf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4_lbl" connectable="0" parent="e4" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_err_csrf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_b0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="c_csrf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_wait" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6_lbl" connectable="0" parent="e6" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="conn_b_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_wait" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_input" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_filled" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="c_filled" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_emp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10_lbl" connectable="0" parent="e10" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_err_emp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_b1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="c_filled" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_send" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_lbl" connectable="0" parent="e12" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="n_send" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_lookup" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="n_lookup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_a1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="conn_a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_found" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="c_found" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_nf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16_lbl" connectable="0" parent="e16" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="n_log_nf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_nf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="n_err_nf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_b2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="c_found" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_adm_blk" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19_lbl" connectable="0" parent="e19" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="c_adm_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_adm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20_lbl" connectable="0" parent="e20" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="n_log_adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_adm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="n_err_adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_v1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="c_adm_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_tmp_blk" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23_lbl" connectable="0" parent="e23" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="c_tmp_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_tmp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24_lbl" connectable="0" parent="e24" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="n_log_tmp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_tmp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="n_err_tmp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_v2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="c_tmp_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_verify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27_lbl" connectable="0" parent="e27" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="n_verify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_pass" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="c_pass" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_inc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29_lbl" connectable="0" parent="e29" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="n_inc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="c_limit" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="c_limit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_bad" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31_lbl" connectable="0" parent="e31" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="n_log_bad" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_bad" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="n_err_bad" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_b3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="c_limit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_block" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34_lbl" connectable="0" parent="e34" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="n_block" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_blk" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="n_log_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_err_blk" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="n_err_blk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="conn_v3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" edge="1" parent="1" source="c_pass" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_reset" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38_lbl" connectable="0" parent="e38" style="edgeLabel;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=GOSTRUS Type A;fontStyle=2;html=1;labelBackgroundColor=#ffffff;fontColor=#000000;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="n_reset" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_session" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" edge="1" parent="1" source="n_session" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_log_ok" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="n_log_ok" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_calc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e42" edge="1" parent="1" source="n_calc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_main" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="n_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" edge="1" parent="1" source="conn_v_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=GOSTRUS Type A;fontStyle=2;fontSize=20;" target="n_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
