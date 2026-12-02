@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" agent="draw.io" version="24.0.0">
+  <diagram name="Диаграмма классов" id="subscope-class-login">
+    <mxGraphModel dx="1460" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1460" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Column 1: Web & Spring Security handlers -->
+        <mxCell id="c_base_fail" value="&lt;b&gt;org.springframework.security::&lt;br&gt;SimpleUrlAuthenticationFailureHandler&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c_base_fail_attr" value="# defaultFailureUrl: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_base_fail">
+          <mxGeometry y="40" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_base_fail_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_base_fail">
+          <mxGeometry y="66" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_base_fail_ops" value="+ onAuthenticationFailure(req: HttpServletRequest,&lt;br&gt;&amp;nbsp;&amp;nbsp;res: HttpServletResponse, ex: AuthenticationException): void&lt;br&gt;# setDefaultFailureUrl(url: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_base_fail">
+          <mxGeometry y="70" width="380" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_fail" value="&lt;b&gt;subscope::web::LoginFailureHandler&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="225" width="380" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="c_fail_attr" value="- attemptService: LoginAttemptService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_fail">
+          <mxGeometry y="28" width="380" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c_fail_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_fail">
+          <mxGeometry y="56" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_fail_ops" value="+ «create» LoginFailureHandler(service: LoginAttemptService)&lt;br&gt;+ /onAuthenticationFailure(req: HttpServletRequest,&lt;br&gt;&amp;nbsp;&amp;nbsp;res: HttpServletResponse, ex: AuthenticationException): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_fail">
+          <mxGeometry y="60" width="380" height="88" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_sec" value="&lt;b&gt;subscope::web::SecurityConfig&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="445" width="380" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sec_attr" value="- &lt;u&gt;BCRYPT_COST: Integer = 10&lt;/u&gt;&lt;br&gt;- userDetailsService: SubScopeUserDetailsService&lt;br&gt;- failureHandler: LoginFailureHandler&lt;br&gt;- successHandler: LoginSuccessHandler" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_sec">
+          <mxGeometry y="28" width="380" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sec_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_sec">
+          <mxGeometry y="106" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sec_ops" value="+ «create» SecurityConfig(uds, failHandler, okHandler)&lt;br&gt;+ securityFilterChain(http: HttpSecurity): SecurityFilterChain&lt;br&gt;+ passwordEncoder(): PasswordEncoder&lt;br&gt;+ sessionRegistry(): SessionRegistry" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_sec">
+          <mxGeometry y="110" width="380" height="98" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_ctrl" value="&lt;b&gt;subscope::web::LoginController&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="720" width="380" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ctrl_ops" value="+ loginPage(error: String, locked: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;blocked: String, logout: String, model: Model): String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=6;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_ctrl">
+          <mxGeometry y="28" width="380" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- Column 2: Auth & Lockout services -->
+        <mxCell id="c_att" value="&lt;b&gt;subscope::account::LoginAttemptService&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="535" y="30" width="380" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="c_att_attr" value="+ &lt;u&gt;MAX_FAILED_ATTEMPTS: Integer = 5&lt;/u&gt;&lt;br&gt;+ &lt;u&gt;LOCK_MINUTES: Integer = 15&lt;/u&gt;&lt;br&gt;- userRepository: AppUserRepository&lt;br&gt;- auditLogger: AuthAuditLogger&lt;br&gt;- clock: Clock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_att">
+          <mxGeometry y="28" width="380" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="c_att_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_att">
+          <mxGeometry y="120" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_att_ops" value="+ «create» LoginAttemptService(repo, auditLogger, clock)&lt;br&gt;+ isTemporarilyLocked(email: String): Boolean&lt;br&gt;+ recordFailure(email: String, remoteAddr: String): Boolean&lt;br&gt;+ recordSuccess(email: String, remoteAddr: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_att">
+          <mxGeometry y="124" width="380" height="94" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_iuds" value="«interface»&lt;br&gt;&lt;b&gt;org.springframework.security::UserDetailsService&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="535" y="305" width="380" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c_iuds_ops" value="+ loadUserByUsername(username: String): UserDetails" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_iuds">
+          <mxGeometry y="42" width="380" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_uds" value="&lt;b&gt;subscope::account::SubScopeUserDetailsService&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="535" y="460" width="380" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="c_uds_attr" value="- userRepository: AppUserRepository&lt;br&gt;- clock: Clock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_uds">
+          <mxGeometry y="28" width="380" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_uds_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_uds">
+          <mxGeometry y="72" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_uds_ops" value="+ «create» SubScopeUserDetailsService(&lt;br&gt;&amp;nbsp;&amp;nbsp;userRepository: AppUserRepository, clock: Clock)&lt;br&gt;+ /loadUserByUsername(email: String): UserDetails" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_uds">
+          <mxGeometry y="76" width="380" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_bcrypt" value="&lt;b&gt;org.springframework.security::BCryptPasswordEncoder&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="535" y="705" width="380" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="c_bcrypt_attr" value="- strength: Integer = 10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_bcrypt">
+          <mxGeometry y="28" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_bcrypt_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_bcrypt">
+          <mxGeometry y="54" width="380" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_bcrypt_ops" value="+ encode(rawPassword: CharSequence): String {final}&lt;br&gt;+ matches(raw: CharSequence, encoded: String): Boolean {final}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_bcrypt">
+          <mxGeometry y="58" width="380" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Column 3: Audit Logger, JPA Repository, AppUser Entity -->
+        <mxCell id="c_audit" value="&lt;b&gt;subscope::account::AuthAuditLogger&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="30" width="390" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="c_audit_attr" value="- logger: org.slf4j.Logger" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_audit">
+          <mxGeometry y="28" width="390" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c_audit_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_audit">
+          <mxGeometry y="56" width="390" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_audit_ops" value="+ «create» AuthAuditLogger()&lt;br&gt;+ logSuccess(email: String, remoteAddr: String): void&lt;br&gt;+ logFailure(email: String, reason: String, ip: String): void&lt;br&gt;+ logLockout(email: String, until: Instant, ip: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_audit">
+          <mxGeometry y="60" width="390" height="102" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_jpa" value="«interface»&lt;br&gt;&lt;b&gt;org.springframework.data::JpaRepository&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="235" width="390" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="c_jpa_ops" value="+ findById(id: Long): Optional&amp;lt;AppUser&amp;gt;&lt;br&gt;+ save(entity: AppUser): AppUser" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=6;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_jpa">
+          <mxGeometry y="42" width="390" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_repo" value="«interface»&lt;br&gt;&lt;b&gt;subscope::account::AppUserRepository&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E8F4F8;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="390" width="390" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c_repo_ops" value="+ findByEmailIgnoreCase(email: String): Optional&amp;lt;AppUser&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_repo">
+          <mxGeometry y="42" width="390" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_user" value="&lt;b&gt;subscope::account::AppUser&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="545" width="390" height="278" as="geometry" />
+        </mxCell>
+        <mxCell id="c_user_attr" value="- id: Long&lt;br&gt;- email: String&lt;br&gt;- passwordHash: String&lt;br&gt;- role: UserRole&lt;br&gt;- status: UserStatus&lt;br&gt;- failedLogins: Short = 0&lt;br&gt;- lockedUntil: Instant" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_user">
+          <mxGeometry y="28" width="390" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c_user_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="c_user">
+          <mxGeometry y="150" width="390" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="c_user_ops" value="+ «create» AppUser(email, hash, role, now)&lt;br&gt;+ isBlocked(): Boolean&lt;br&gt;+ isLockedAt(now: Instant): Boolean&lt;br&gt;+ recordFailedLogin(now: Instant, max: Integer,&lt;br&gt;&amp;nbsp;&amp;nbsp;lockMin: Integer): Boolean&lt;br&gt;+ resetFailedLogins(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;html=1;whiteSpace=wrap;" vertex="1" parent="c_user">
+          <mxGeometry y="154" width="390" height="124" as="geometry" />
+        </mxCell>
+
+        <!-- Relationships -->
+        <!-- 1. Generalization: LoginFailureHandler -> SimpleUrlAuthenticationFailureHandler -->
+        <mxCell id="e1" value="" style="endArrow=block;endFill=0;endSize=10;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="c_fail" target="c_base_fail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 2. Aggregation: SecurityConfig <>- LoginFailureHandler -->
+        <mxCell id="e2" value="- failureHandler" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_sec" target="c_fail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 3. Dependency: SecurityConfig ..> LoginController -->
+        <mxCell id="e3" value="«use»" style="endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_sec" target="c_ctrl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 4. Aggregation: LoginFailureHandler <>- LoginAttemptService -->
+        <mxCell id="e4" value="- attemptService" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_fail" target="c_att">
+          <mxGeometry x="0.1" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="472" y="295" />
+              <mxPoint x="472" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 5. Aggregation: SecurityConfig <>- SubScopeUserDetailsService -->
+        <mxCell id="e5" value="- userDetailsService" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_sec" target="c_uds">
+          <mxGeometry x="0.05" y="14" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="472" y="538" />
+              <mxPoint x="472" y="538" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 6. Dependency: SecurityConfig ..> BCryptPasswordEncoder -->
+        <mxCell id="e6" value="«use»" style="endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_sec" target="c_bcrypt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="472" y="615" />
+              <mxPoint x="472" y="764" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 7. Interface Realization: SubScopeUserDetailsService ..|> UserDetailsService -->
+        <mxCell id="e7" value="" style="endArrow=block;endFill=0;endSize=10;dashed=1;dashPattern=6 4;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="c_uds" target="c_iuds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 8. Aggregation: LoginAttemptService <>- AuthAuditLogger -->
+        <mxCell id="e8" value="- auditLogger" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_att" target="c_audit">
+          <mxGeometry x="0.05" y="14" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="978" y="110" />
+              <mxPoint x="978" y="110" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 9. Aggregation: LoginAttemptService <>- AppUserRepository -->
+        <mxCell id="e9" value="- userRepository" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_att" target="c_repo">
+          <mxGeometry x="-0.12" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="978" y="205" />
+              <mxPoint x="978" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 10. Aggregation: SubScopeUserDetailsService <>- AppUserRepository -->
+        <mxCell id="e10" value="- userRepository" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=none;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_uds" target="c_repo">
+          <mxGeometry x="0.0" y="14" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="978" y="495" />
+              <mxPoint x="978" y="458" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 11. Dependency: SubScopeUserDetailsService ..> AppUser -->
+        <mxCell id="e11" value="«use»" style="endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_uds" target="c_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="978" y="575" />
+              <mxPoint x="978" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 12. Generalization: AppUserRepository -> JpaRepository -->
+        <mxCell id="e12" value="" style="endArrow=block;endFill=0;endSize=10;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="c_repo" target="c_jpa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 13. Dependency: AppUserRepository ..> AppUser -->
+        <mxCell id="e13" value="«use»" style="endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_repo" target="c_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
