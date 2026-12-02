@@ -61,4 +61,6 @@ informed: Заказчик
 
 ## Дополнительная информация
 
-SDD: 004-information, 011-deployment. Связано с ADR-0001 (одна база на всё приложение).
+SDD: 004-information, 011-deployment, `013-class-login`, `014-component-login`, `015-deployment-login`. Связано с ADR-0001 (одна база на всё приложение).
+
+Статическая структура (ЛР6, `ADR-0009`): доступ к таблице `app_user` представлен интерфейсом `AppUserRepository` (наследник `JpaRepository`) на диаграмме классов (`013-class-login`), компонентом `База данных PostgreSQL 16 (app_user, flyway)` с интерфейсом `IUsersDB` на диаграмме компонентов (`014-component-login`), а миграция `db/migration/V1__init.sql` и библиотека `flyway-core.jar` в составе `subscope.jar` — на диаграмме развёртывания (`015-deployment-login`).

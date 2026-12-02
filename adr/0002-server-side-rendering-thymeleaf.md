@@ -64,4 +64,6 @@ informed: Заказчик, преподаватель О.М. Внук
 
 ## Дополнительная информация
 
-SRS: Приложение В, замечание 6; REQ-INT-001. SDD: 002-composition, 005-interface, 010-patterns. Пересмотреть при планировании мобильного приложения (раздел 2.6 SRS, отложено).
+SRS: Приложение В, замечание 6; REQ-INT-001. SDD: 002-composition, 005-interface, 010-patterns, `013-class-login`, `014-component-login`, `015-deployment-login`. Пересмотреть при планировании мобильного приложения (раздел 2.6 SRS, отложено).
+
+Статическая структура (ЛР6, `ADR-0009`): контроллер `subscope::web::LoginController` отражён на диаграмме классов (`013-class-login`), клиентский компонент `Веб-браузер (форма входа Thymeleaf)` — на диаграмме компонентов (`014-component-login`), а шаблон `login.html` в каталоге `BOOT-INF/classes` архива `subscope.jar` — на диаграмме развёртывания (`015-deployment-login`).
